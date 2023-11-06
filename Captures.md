@@ -1,0 +1,6 @@
+Welcome to the NBA-Roster-Game wiki!
+
+I Developed an innovative basketball-themed game that blends my enthusiasm for basketball with my experience in coding. Maintaining current knowledge of all NBA teams, amidst frequent player movements, trades, and signings, presents a significant challenge. To address this, I planned and executed a project that enables me to sharpen my knowledge of team rosters while staying up to date on the latest developments. Leveraging web scraping techniques, I ensured the acquisition of up-to-date player information, resulting in consistently accurate and current team rosters. Subsequently, I engineered an environment for a vintage-style NBA guessing game, demonstrating my ability to blend creative thinking with technical acumen. 
+
+![Screen Shot 2023-11-05 at 7 35 16 PM](https://github.com/calebriggs/NBA-Roster-Game/assets/143828817/e62ec105-7d20-4dac-93b8-44fdaae1f02f)
+![Screen Shot 2023-11-05 at 7 39 25 PM](https://github.com/calebriggs/NBA-Roster-Game/assets/143828817/305679f4-0c42-4d28-87ca-228e0459318e)
